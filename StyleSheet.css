@@ -1,0 +1,118 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        nav {
+            background-color: rgb(28, 168, 77);
+            padding: 20px 30px;
+        }
+
+        .logo {
+            display: inline-block;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .menu {
+            float: right;
+        }
+
+        .menu a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        #good {
+            background-color: black;
+            color: white;
+            padding: 50px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: rgb(28, 168, 77);
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #location {
+            display: flex;
+            gap: 30px;
+            padding: 40px;
+            background-color: #f4f4f4;
+        }
+
+        .photo-box img {
+            width: 250px;
+            height: auto;
+        }
+
+        #map {
+            flex: 1;
+        }
+
+        #map h2 {
+            text-align: right;
+            margin-bottom: 15px;
+        }
+
+        #map iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+        }
+
+        footer {
+            background-color: rgb(135, 116, 116);
+            text-align: right;
+            padding: 15px 30px;
+        }
+
+        .social-icon {
+            width: 35px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            #location {
+                flex-direction: column;
+            }
+
+            .photo-box img {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+        #Res{
+            text-align: center;
+        }
+        #resume {
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+#resume h2 {
+    margin-bottom: 20px;
+}
+.about {
+    display: flex;         
+    gap: 30px;              
+    align-items: center;    
+    padding: 40px;
+}
+
+.profile-photo {
+    width: 250px;
+    height: auto;
+}
+
+.about-text {
+    max-width: 600px;
+}
